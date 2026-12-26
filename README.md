@@ -1,14 +1,20 @@
 ### Hi, I'm Neven 👋
 
-Sea-Doo technician from **Vir, Croatia**. I build my own service tools, custom firmware and software for Sea-Doo watercraft — from CAN diagnostics to custom PCBs and the apps that drive them.
+Sea-Doo technician from **Vir, Croatia**. I take apart the electronics of personal watercraft (engine ECUs, instrument clusters, dealer diagnostics) and build my own tools, firmware and hardware around them. My bench is a Linux workstation, a pile of donor ECUs and a CAN interface.
 
-- 🔧 **JetMedic Tooling** — diagnostics, flashing, module and cluster service for Sea-Doo
-- ⚙️ **Custom files & firmware** — performance and service solutions for Sea-Doo engines
-- 📟 **Embedded** — ESP32, KiCad, CAN bus devices
-- 🏠 **Project VL** — a smart self check-in system for short-term rentals
+**What I work on**
 
-`Python` `C/C++` `ESP32` `Flutter` `KiCad` `CAN` `Linux`
+- 🔧 **JetMedic Tooling**: my own service tool line for Sea-Doo diagnostics, flashing, module coding, cluster recovery, logging and tracking hardware.
+- 🧠 **ECU reverse engineering**: Bosch ME17 engine ECUs (Infineon TriCore), checksums and calibration maps, custom performance and service files.
+- 📟 **Instrument clusters**: RE and custom firmware for BRP gauges (Renesas V850, Cypress Cortex-R4 + i.MX6, Freescale HCS08), CAN-based recovery flashing.
+- 📡 **Dealer-tool bridges**: WiFi/USB bridges and protocol work around BUDS2/BUDS3 diagnostics.
+- 🛠️ **Embedded and hardware**: STM32G4, ESP32, KiCad PCBs, CAN/UDS tooling, logic-analyzer and bench automation.
+- 🤖 **AI-assisted workshop**: I work with Claude, Kimi and local models as a team. They share one SSD, written rules and append-only work logs.
 
-**Public:** [BetSight](https://github.com/nroxa92/betsight) · [CoinSight](https://github.com/nroxa92/coinsight)
+`Python` `C/C++` `TriCore` `V850` `STM32` `ESP32` `CAN / UDS / KWP2000` `KiCad` `Flutter` `Linux`
 
-<sub>🇭🇷 Sea-Doo serviser s Vira — alati, firmware i softver za Sea-Doo.</sub>
+Most of my work (about 90 repositories across my own account and the Sea-Doo / JetMedic organizations) is **private**. It is client and workshop work.
+
+**Public:** [BetSight](https://github.com/nroxa92/betsight) (Flutter app: sports-betting analysis, multi-source confluence scoring and an LLM analyst) · [CoinSight](https://github.com/nroxa92/coinsight) (Flutter app: early-stage crypto discovery, confluence scoring, Claude analysis and Binance Spot trading)
+
+<sub>🇭🇷 Sea-Doo serviser s Vira: vlastiti alati, firmware i hardver za Sea-Doo elektroniku.</sub>
